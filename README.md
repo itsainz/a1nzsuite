@@ -1,3 +1,19 @@
-# A1NZ Suite Releases
+# A1NZ Suite
 
-Public release binaries for A1NZ Suite automatic updates. No source code is stored here.
+Canal oficial de instaladores e atualizações automáticas do **A1NZ Suite** (Windows 10/11, 64-bit).
+
+> Este repositório contém **apenas os binários oficiais de instalação e atualização** (nenhum código-fonte).
+
+## Download rápido
+
+- **Versão atual:** `v0.1.3` (~93.5 MB)
+- **Baixar instalador:** [A1NZ-Suite-Setup-0.1.3.exe](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.3.exe)
+- **Todas as versões:** [Releases](https://github.com/itsainz/a1nzsuite/releases/latest)
+- **SHA-256:** `ef0e72b3c1dc40700351fa3c221b1edf4006172642eb2f889aba08f309b9ae8e`
+
+## Como instalar e atualizar
+
+1. Baixe e abra o `A1NZ-Suite-Setup-0.1.3.exe` (não precisa de permissão de administrador).
+2. Se o Windows SmartScreen exibir aviso por ser um executável sem certificado pago, clique em **Mais informações** → **Executar assim mesmo**.
+3. Entre com sua chave `A1NZ-...` e detecte sua conta.
+4. **Atualizações automáticas:** depois de instalado, o app verifica e baixa novas versões sozinho em segundo plano e mostra um aviso discreto para reiniciar quando estiver pronto.
