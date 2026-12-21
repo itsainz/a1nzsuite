@@ -1,0 +1,99 @@
+name: Sync README & Download Buttons
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update READMEs and SVG buttons from latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          node --input-type=module <<'EOF'
+          import fs from "node:fs";
+
+          const repo = process.env.REPO;
+          const headers = { "User-Agent": "a1nz-readme-sync", Accept: "application/vnd.github+json" };
+          if (process.env.GH_TOKEN) headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
+
+          const relRes = await fetch(`https://api.github.com/repos/${repo}/releases/latest`, { headers });
+          if (!relRes.ok) throw new Error(`releases/latest HTTP ${relRes.status}`);
+          const rel = await relRes.json();
+
+          const version = String(rel.tag_name || "").replace(/^v/i, "").trim();
+          if (!/^\d+\.\d+\.\d+/.test(version)) throw new Error(`Invalid version: ${version}`);
+
+          const exe = (rel.assets || []).find((a) => /\.exe$/i.test(a.name));
+          if (!exe) throw new Error("No .exe asset found in latest release");
+
+          const sizeBytes = Number(exe.size || 0);
+          const sizeBytesFmt = sizeBytes.toLocaleString("en-US");
+          const sizeMb = (sizeBytes / (1024 * 1024)).toFixed(1);
+          const releaseDate = String(rel.published_at || new Date().toISOString()).slice(0, 10);
+
+          let sha512 = "";
+          const ymlAsset = (rel.assets || []).find((a) => a.name === "latest.yml");
+          if (ymlAsset?.browser_download_url) {
+            const ymlRes = await fetch(ymlAsset.browser_download_url);
+            if (ymlRes.ok) {
+              const yml = await ymlRes.text();
+              sha512 = (yml.match(/^sha512:\s*(\S+)/m) || [])[1] || "";
+            }
+          }
+
+          const files = [
+            "README.md",
+            "README.ru.md",
+            "README.ja.md",
+            "assets/btn-download-en.svg",
+            "assets/btn-download-ru.svg",
+            "assets/btn-download-ja.svg",
+            "assets/hero-en.svg",
+            "assets/hero-ru.svg",
+            "assets/hero-ja.svg",
+            "assets/workflow-en.svg",
+            "assets/workflow-ru.svg",
+            "assets/workflow-ja.svg",
+          ];
+
+          for (const file of files) {
+            if (!fs.existsSync(file)) continue;
+            let text = fs.readFileSync(file, "utf8");
+            text = text
+              .replace(/A1NZ-Suite-Setup-\d+\.\d+\.\d+(?:-[\w.]+)?\.exe/g, exe.name)
+              .replace(/v\d+\.\d+\.\d+(?:-[\w.]+)?/g, `v${version}`)
+              .replace(/\b\d+\.\d+\s*MB\b/g, (m) => (m === "7.0 MB" ? m : `${sizeMb} MB`))
+              .replace(/[\d,]+\s*bytes/g, `${sizeBytesFmt} bytes`)
+              .replace(/`\d{4}-\d{2}-\d{2}`/g, `\`${releaseDate}\``);
+            if (sha512 && file.endsWith(".md")) {
+              text = text.replace(/(```text\r?\n)([A-Za-z0-9+/=]{60,})(\r?\n```)/, `$1${sha512}$3`);
+            }
+            fs.writeFileSync(file, text, "utf8");
+          }
+          console.log(`Synced ${repo} to v${version} (${exe.name}, ${sizeMb} MB, ${releaseDate})`);
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet; then
+            echo "Already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.ru.md README.ja.md assets/*.svg
+          git commit -m "chore: sync download buttons and README to latest release"
+          git push origin main
