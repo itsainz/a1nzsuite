@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="56" viewBox="0 0 242 56" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="242" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d1830"/>
+      <stop offset="100%" stop-color="#11101a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="240.5" height="54.5" rx="14" fill="url(#bg)" stroke="#8b5cf6" stroke-width="1.35"/>
+  <g transform="translate(18, 17)"><circle cx="11" cy="11" r="9.5" stroke="#c4b5fd" stroke-width="1.8"/><path d="M9.2 7.5 15 11l-5.8 3.5V7.5Z" fill="#c4b5fd"/></g>
+  <text x="50" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans JP', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fafafa">Смотреть видео 1080p</text>
+  <text x="50" y="42" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#c4b5fd">63.9с · Со звуком (MP4)</text>
+</svg>

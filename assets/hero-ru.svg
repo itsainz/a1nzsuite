@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <radialGradient id="amb" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="maskG" cx="50%" cy="50%" r="50%">
+      <stop offset="25%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+    <mask id="gmask"><rect width="1200" height="320" fill="url(#maskG)"/></mask>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="#060609"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)" mask="url(#gmask)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#amb)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.5" stroke="url(#border)" stroke-width="1.5"/>
+
+  <!-- Top badge -->
+  <rect x="430" y="28" width="340" height="26" rx="13" fill="rgba(245,158,11,0.10)" stroke="rgba(245,158,11,0.38)" stroke-width="1"/>
+  <circle cx="448" cy="41" r="3.5" fill="#f59e0b"/>
+  <text x="608" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.06em" fill="#fbbf24">ДЕСКТОП · v0.1.9 · WINDOWS 10/11 (64-BIT)</text>
+
+  <!-- Brand Lockup -->
+  <g transform="translate(405, 79) scale(0.7)">
+    <path d="M50 8 L86 29 L86 71 L50 92 L14 71 L14 29 Z" fill="#090a0f" stroke="#fafafa" stroke-width="6.2" stroke-linejoin="round"/>
+    <path d="M33 65 L50 32 L67 65" fill="none" stroke="#f59e0b" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="498" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans JP', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="0.10em" fill="#fafafa">A1NZ <tspan fill="#f59e0b">SUITE</tspan></text>
+
+  <!-- Divider -->
+  <rect x="450" y="156" width="300" height="1.5" rx="1" fill="url(#rule)"/>
+
+  <!-- Taglines -->
+  <text x="600" y="194" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans JP', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#f4f4f5">Единый пакет автоматизации Discord со встроенным локальным движком.</text>
+  <text x="600" y="224" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#a1a1aa" letter-spacing="0.04em">Без терминала · Реальный API · Автообновления</text>
+
+  <!-- Feature chips -->
+  <g>
+        <rect x="158" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="216" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">MovCall</text>
+      </g>
+  <g>
+        <rect x="286" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="344" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">Orbs</text>
+      </g>
+  <g>
+        <rect x="414" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="472" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">Значки</text>
+      </g>
+  <g>
+        <rect x="542" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="600" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">RPC Студия</text>
+      </g>
+  <g>
+        <rect x="670" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="728" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">Защита</text>
+      </g>
+  <g>
+        <rect x="798" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="856" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">Мульти-акк</text>
+      </g>
+  <g>
+        <rect x="926" y="254" width="116" height="30" rx="15" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="984" y="274" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#d4d4d8">Режим Феникс</text>
+      </g>
+</svg>
