@@ -16,10 +16,10 @@
 
 <!-- Stylized Primary Action Buttons -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-en.svg" alt="Download Setup v0.1.9" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-en.svg" alt="Watch 1080p Tutorial" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://edencorp.pro"><img src="assets/btn-store-en.svg" alt="Get License Key" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-en.svg" alt="All Releases" height="56" /></a>
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-en.svg" alt="Download Setup v0.1.9" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-en.svg" alt="Watch 1080p Tutorial" height="44" /></a>&nbsp;
+  <a href="https://edencorp.pro"><img src="assets/btn-store-en.svg" alt="Get License Key" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-en.svg" alt="All Releases" height="44" /></a>
 </p>
 
 <p><sub>Official Windows 10/11 (64-bit) distribution channel · Binaries and auto-updates only (no source code)</sub></p>

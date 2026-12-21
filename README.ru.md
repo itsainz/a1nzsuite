@@ -16,10 +16,10 @@
 
 <!-- Стилизованные кнопки -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-ru.svg" alt="Скачать Setup v0.1.9" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ru.svg" alt="Смотреть видео 1080p" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://edencorp.pro"><img src="assets/btn-store-ru.svg" alt="Получить ключ" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ru.svg" alt="Все релизы" height="56" /></a>
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-ru.svg" alt="Скачать Setup v0.1.9" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ru.svg" alt="Смотреть видео 1080p" height="44" /></a>&nbsp;
+  <a href="https://edencorp.pro"><img src="assets/btn-store-ru.svg" alt="Получить ключ" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ru.svg" alt="Все релизы" height="44" /></a>
 </p>
 
 <p><sub>Официальный канал загрузок Windows 10/11 (64-bit) · Только установщики и автообновления (без исходного кода)</sub></p>

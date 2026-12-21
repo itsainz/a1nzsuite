@@ -16,10 +16,10 @@
 
 <!-- スタイルボタン -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-ja.svg" alt="v0.1.9 をダウンロード" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ja.svg" alt="1080p 動画を見る" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://edencorp.pro"><img src="assets/btn-store-ja.svg" alt="ライセンス取得" height="56" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ja.svg" alt="全リリース" height="56" /></a>
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.1.9.exe"><img src="assets/btn-download-ja.svg" alt="v0.1.9 をダウンロード" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ja.svg" alt="1080p 動画を見る" height="44" /></a>&nbsp;
+  <a href="https://edencorp.pro"><img src="assets/btn-store-ja.svg" alt="ライセンス取得" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ja.svg" alt="全リリース" height="44" /></a>
 </p>
 
 <p><sub>Windows 10/11 (64-bit) 公式配布チャネル · インストーラーと自動更新のみ（ソースコードは非公開）</sub></p>
