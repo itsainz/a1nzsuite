@@ -16,7 +16,7 @@
 
 <!-- スタイルボタン -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.3.exe"><img src="assets/btn-download-ja.svg" alt="v0.2.3 をダウンロード" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.4.exe"><img src="assets/btn-download-ja.svg" alt="v0.2.4 をダウンロード" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ja.svg" alt="1080p 動画を見る" height="44" /></a>&nbsp;
   <a href="https://edencorp.pro"><img src="assets/btn-store-ja.svg" alt="ライセンス取得" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ja.svg" alt="全リリース" height="44" /></a>
@@ -50,7 +50,7 @@
   <img src="assets/workflow-ja.svg" alt="ダウンロード・インストール・Discord検出・有効化" width="100%" />
 </div>
 
-1. **ダウンロード:** [`A1NZ-Suite-Setup-0.2.3.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.3.exe)（`93.7 MB`、管理者権限不要）。
+1. **ダウンロード:** [`A1NZ-Suite-Setup-0.2.4.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.4.exe)（`93.7 MB`、管理者権限不要）。
 2. **SmartScreen の警告:** 有料のコード署名証明書を使用していないため、Windows が確認画面を表示する場合があります。**詳細情報 → 実行** をクリックしてください。
 3. **ログインと検出:** Discord の DM に届いた `A1NZ-...` キー（[edencorp.pro](https://edencorp.pro)）を入力し、**アカウントを自動検出** を押します（公式 Discord・Phoenix・カスタムクライアント対応）。
 4. **自動アップデート:** ログイン画面やアプリ内バナーから、最新版のチェック・ダウンロード・更新がそのまま行えます。
@@ -84,21 +84,21 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## リリース検証情報 (`v0.2.3`)
+## リリース検証情報 (`v0.2.4`)
 
 | 項目 | 値 |
 | :--- | :--- |
-| **バージョン** | `v0.2.3` |
+| **バージョン** | `v0.2.4` |
 | **公開日** | `2026-12-21` |
 | **対応OS** | Windows 10 / 11 (64-bit) |
-| **インストーラー** | [`A1NZ-Suite-Setup-0.2.3.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.3.exe)（`98,249,505 bytes` / `93.7 MB`） |
+| **インストーラー** | [`A1NZ-Suite-Setup-0.2.4.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.4.exe)（`98,270,738 bytes` / `93.7 MB`） |
 | **更新マニフェスト** | [`latest.yml`](https://github.com/itsainz/a1nzsuite/releases/latest/download/latest.yml) |
 
 <details>
 <summary><b>SHA-512 チェックサムを表示（<code>latest.yml</code> より）</b></summary>
 
 ```text
-kCiloDSSIf9z6OaAE9l1nY+/5qD1EV54GmNusHefyNpkmfIMv76mXDObAc/5c6XPAjc5fuaI6IDN0qkzwJuXRA==
+yuBdiWAnOQEDDA4v76Yz1zes5H8sl7d29c18cghkwVFSvZD9O2ck2s6RgKHgHF+PaMsI3d1cV/cavh2qgHeTyg==
 ```
 
 </details>
