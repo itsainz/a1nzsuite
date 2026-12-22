@@ -16,7 +16,7 @@
 
 <!-- Стилизованные кнопки -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.5.exe"><img src="assets/btn-download-ru.svg" alt="Скачать Setup v0.2.5" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.6.exe"><img src="assets/btn-download-ru.svg" alt="Скачать Setup v0.2.6" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-ru.svg" alt="Смотреть видео 1080p" height="44" /></a>&nbsp;
   <a href="https://edencorp.pro"><img src="assets/btn-store-ru.svg" alt="Получить ключ" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-ru.svg" alt="Все релизы" height="44" /></a>
@@ -50,7 +50,7 @@
   <img src="assets/workflow-ru.svg" alt="Скачать, установить, найти Discord, активировать" width="100%" />
 </div>
 
-1. **Скачайте** [`A1NZ-Suite-Setup-0.2.5.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.5.exe) (`93.7 MB`, права администратора не требуются).
+1. **Скачайте** [`A1NZ-Suite-Setup-0.2.6.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.6.exe) (`93.7 MB`, права администратора не требуются).
 2. **Предупреждение SmartScreen:** так как установщик не подписан платным сертификатом, Windows может показать окно защиты. Нажмите **Подробнее → Выполнить в любом случае**.
 3. **Вход и поиск аккаунта:** вставьте лицензионный ключ `A1NZ-...` из личных сообщений Discord ([edencorp.pro](https://edencorp.pro)) и нажмите **Автоматически найти аккаунт** (работает с официальным Discord, Phoenix и модифицированными клиентами).
 4. **Автообновления:** проверка, загрузка и установка новых версий доступны прямо с экрана входа и из встроенного баннера.
@@ -84,21 +84,21 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Проверка релиза (`v0.2.5`)
+## Проверка релиза (`v0.2.6`)
 
 | Параметр | Значение |
 | :--- | :--- |
-| **Версия** | `v0.2.5` |
-| **Дата релиза** | `2026-12-21` |
+| **Версия** | `v0.2.6` |
+| **Дата релиза** | `2026-12-22` |
 | **Платформа** | Windows 10 / 11 (64-bit) |
-| **Установщик** | [`A1NZ-Suite-Setup-0.2.5.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.5.exe) (`98,279,019 bytes` / `93.7 MB`) |
+| **Установщик** | [`A1NZ-Suite-Setup-0.2.6.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.2.6.exe) (`98,283,146 bytes` / `93.7 MB`) |
 | **Манифест обновлений** | [`latest.yml`](https://github.com/itsainz/a1nzsuite/releases/latest/download/latest.yml) |
 
 <details>
 <summary><b>Показать контрольную сумму SHA-512 (из <code>latest.yml</code>)</b></summary>
 
 ```text
-hO80VL5aSrBZQOJFEpsBtoa49l9REZ0aEal/UETUTFlfcmtWC0PXVltPEOCLeFJqbjTAeKj8M6yIkmqjp8F7Mg==
+bBYQUYT1G4C8MAQ+hWTpNi9rIp1sORjhCEK09/jXCweBmFLXdjIr52utMD3l57obMDMmiEYJIwud9zCnZoze6Q==
 ```
 
 </details>
