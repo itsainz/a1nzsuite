@@ -91,14 +91,14 @@
 | **Версия** | `v0.3.0` |
 | **Дата релиза** | `2026-12-29` |
 | **Платформа** | Windows 10 / 11 (64-bit) |
-| **Установщик** | [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe) (`97,229,220 bytes` / `92.7 MB`) |
+| **Установщик** | [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe) (`97,232,000 bytes` / `92.7 MB`) |
 | **Манифест обновлений** | [`latest.yml`](https://github.com/itsainz/a1nzsuite/releases/latest/download/latest.yml) |
 
 <details>
 <summary><b>Показать контрольную сумму SHA-512 (из <code>latest.yml</code>)</b></summary>
 
 ```text
-3H68yqSYyfgRSmWNYXB0ht5bwprOPqkePGLhqliYIJpgkGlFcEY37OJH93DUj2mb2nWYB27FjgtgGkacQcmaVg==
+qwYlU8eTVOwjbTnhWUKfThKWYTErlp5aEFJxV2cIfWnPNgfF+mRIGebLD7Uz7lbmp2lnQX4ZsGuvzMKN36Obng==
 ```
 
 </details>

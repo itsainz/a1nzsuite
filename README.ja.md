@@ -91,14 +91,14 @@
 | **バージョン** | `v0.3.0` |
 | **公開日** | `2026-12-29` |
 | **対応OS** | Windows 10 / 11 (64-bit) |
-| **インストーラー** | [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe)（`97,229,220 bytes` / `92.7 MB`） |
+| **インストーラー** | [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe)（`97,232,000 bytes` / `92.7 MB`） |
 | **更新マニフェスト** | [`latest.yml`](https://github.com/itsainz/a1nzsuite/releases/latest/download/latest.yml) |
 
 <details>
 <summary><b>SHA-512 チェックサムを表示（<code>latest.yml</code> より）</b></summary>
 
 ```text
-3H68yqSYyfgRSmWNYXB0ht5bwprOPqkePGLhqliYIJpgkGlFcEY37OJH93DUj2mb2nWYB27FjgtgGkacQcmaVg==
+qwYlU8eTVOwjbTnhWUKfThKWYTErlp5aEFJxV2cIfWnPNgfF+mRIGebLD7Uz7lbmp2lnQX4ZsGuvzMKN36Obng==
 ```
 
 </details>
