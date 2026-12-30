@@ -16,7 +16,7 @@
 
 <!-- Stylized Primary Action Buttons -->
 <p>
-  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe"><img src="assets/btn-download-en.svg" alt="Download Setup v0.3.0" height="44" /></a>&nbsp;
+  <a href="https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.1.exe"><img src="assets/btn-download-en.svg" alt="Download Setup v0.3.1" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases/download/media/a1nz-tutorial-1080p.mp4"><img src="assets/btn-video-en.svg" alt="Watch 1080p Tutorial" height="44" /></a>&nbsp;
   <a href="https://edencorp.pro"><img src="assets/btn-store-en.svg" alt="Get License Key" height="44" /></a>&nbsp;
   <a href="https://github.com/itsainz/a1nzsuite/releases"><img src="assets/btn-releases-en.svg" alt="All Releases" height="44" /></a>
@@ -50,7 +50,7 @@
   <img src="assets/workflow-en.svg" alt="Download, Install, Detect Discord, Activate" width="100%" />
 </div>
 
-1. **Download** [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe) (`92.7 MB`, no admin rights needed).
+1. **Download** [`A1NZ-Suite-Setup-0.3.1.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.1.exe) (`92.7 MB`, no admin rights needed).
 2. **SmartScreen notice:** because the installer does not use a paid code-signing certificate, Windows may show a warning. Click **More info → Run anyway**.
 3. **Sign in & detect:** paste your `A1NZ-...` license key from your Discord DM ([edencorp.pro](https://edencorp.pro)) and click **Auto-detect account** for Discord Desktop, Phoenix, or modded clients.
 4. **Built-in updates:** check, download, and install new releases straight from the login screen or the in-app update banner.
@@ -84,21 +84,21 @@ Customize the entire desktop interface accent and glow intensity in real time wi
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Release Verification (`v0.3.0`)
+## Release Verification (`v0.3.1`)
 
 | Property | Value |
 | :--- | :--- |
-| **Version** | `v0.3.0` |
-| **Release Date** | `2026-12-29` |
+| **Version** | `v0.3.1` |
+| **Release Date** | `2026-12-30` |
 | **Platform** | Windows 10 / 11 (64-bit) |
-| **Installer** | [`A1NZ-Suite-Setup-0.3.0.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.0.exe) (`97,232,000 bytes` / `92.7 MB`) |
+| **Installer** | [`A1NZ-Suite-Setup-0.3.1.exe`](https://github.com/itsainz/a1nzsuite/releases/latest/download/A1NZ-Suite-Setup-0.3.1.exe) (`97,241,864 bytes` / `92.7 MB`) |
 | **Updates Feed** | [`latest.yml`](https://github.com/itsainz/a1nzsuite/releases/latest/download/latest.yml) |
 
 <details>
 <summary><b>Show SHA-512 Checksum (from <code>latest.yml</code>)</b></summary>
 
 ```text
-qwYlU8eTVOwjbTnhWUKfThKWYTErlp5aEFJxV2cIfWnPNgfF+mRIGebLD7Uz7lbmp2lnQX4ZsGuvzMKN36Obng==
+6tHWgOvhQhbROs4fnphWwsLlnhxmYin6fM5Pi8opncR39J9UJdVrdsWME8JToiQBCvZxyVtejZHsX+Glg+cnjw==
 ```
 
 </details>
